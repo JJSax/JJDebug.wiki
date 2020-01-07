@@ -5,7 +5,7 @@ This helps you keep track of variables without spamming the console and makes it
 
 This should be pretty simple to use.
 
-`
+```lua
 jjdebug = require("jjdebug") -- grab the library
 
 function love.load()
@@ -20,7 +20,7 @@ end
 function love.draw()
   jjdeb:draw() -- draws it
 end
-`
+```
 
 
 
